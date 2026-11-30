@@ -5,7 +5,7 @@ menu:
   log_epc:
     parent: Atividades de aprendizagem
     weight: 22
-title: 5. Gestão de estoques
+title: 4. Gestão de estoques
 editor_options: 
   markdown: 
     wrap: 70
