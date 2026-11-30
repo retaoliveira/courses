@@ -1,0 +1,65 @@
+---
+date: "2022-11-165T00:00:00+01:00"
+draft: false
+menu:
+  log_epc:
+    parent: Atividades de aprendizagem
+    weight: 22
+title: 5. Gestão de estoques
+editor_options: 
+  markdown: 
+    wrap: 70
+output: 
+  blogdown::html_page:
+    toc: true
+type: docs
+weight: 26
+---
+
+
+<div id="TOC">
+<ul>
+<li><a href="#estudo-de-caso-distribuidora-horizonte-ltda." id="toc-estudo-de-caso-distribuidora-horizonte-ltda.">Estudo de Caso: Distribuidora Horizonte Ltda.</a></li>
+<li><a href="#quest%C3%B5es" id="toc-questões">Questões</a></li>
+</ul>
+</div>
+
+<script type="text/x-mathjax-config">
+MathJax.Hub.Config({
+  tex2jax: {
+    skipTags: ['script', 'noscript', 'style', 'textarea', 'pre']
+  }
+});
+</script>
+<script async type="text/javascript"
+  src="https://cdn.mathjax.org/mathjax/latest/MathJax.js?config=TeX-AMS-MML_HTMLorMML">
+</script>
+<div id="estudo-de-caso-distribuidora-horizonte-ltda." class="section level2">
+<h2>Estudo de Caso: Distribuidora Horizonte Ltda.</h2>
+<p>A <strong>Distribuidora Horizonte Ltda.</strong> gerencia o componente <strong>SKU-M40</strong> (motor auxiliar industrial) com os seguintes parâmetros operacionais:</p>
+<ul>
+<li><strong>Demanda anual (<span class="math inline">\(D\)</span>):</strong> 7.200 unidades/ano (ano comercial de 360 dias <span class="math inline">\(\rightarrow\)</span> demanda média diária <span class="math inline">\(\bar{d} = 20\)</span> un/dia).</li>
+<li><strong>Variabilidade da demanda:</strong> desvio-padrão diário <span class="math inline">\(\sigma_d = 5\)</span> unidades/dia.</li>
+<li><strong>Custo unitário de aquisição (<span class="math inline">\(C\)</span>):</strong> R<span>$</span> 80,00 por unidade.</li>
+<li><strong>Taxa de manutenção de estoque (<span class="math inline">\(i\)</span>):</strong> 25% ao ano sobre o valor do item (<span class="math inline">\(H = i \cdot C\)</span>).</li>
+<li><strong>Custo de processamento por pedido (<span class="math inline">\(C_p\)</span>):</strong> R<span>$</span> 180,00 por pedido.</li>
+<li><strong>Tempo de reposição (<em>lead time</em>):</strong> fixo em <span class="math inline">\(LT = 9\)</span> dias (<span class="math inline">\(\sigma_{LT} = 0\)</span>).</li>
+<li><strong>Nível de serviço desejado:</strong> 95% (<span class="math inline">\(z = 1{,}65\)</span>).</li>
+</ul>
+<hr />
+</div>
+<div id="questões" class="section level2">
+<h2>Questões</h2>
+<ol style="list-style-type: decimal">
+<li><p><strong>Lote Econômico de Compras (LEC):</strong>
+Calcule o tamanho ótimo do lote de compra (<span class="math inline">\(Q^*\)</span>) e o número esperado de pedidos por ano (<span class="math inline">\(N = D / Q^*\)</span>). Qual é o custo total anual de pedido + manutenção nesse ponto ótimo?</p></li>
+<li><p><strong>Estoque de Segurança (<span class="math inline">\(ES\)</span>):</strong>
+Calcule o nível de estoque de segurança necessário para atender ao nível de serviço de 95% (<span class="math inline">\(ES = z \cdot \sigma_d \cdot \sqrt{LT}\)</span>). Explique o papel gerencial dessa reserva.</p></li>
+<li><p><strong>Ponto de Pedido (<span class="math inline">\(PP\)</span>):</strong>
+Considerando revisão contínua <span class="math inline">\((Q, r)\)</span>, em qual nível de estoque disponível deve ser disparado um novo pedido de compra?</p></li>
+<li><p><strong>Indicadores de Desempenho (Giro e Cobertura):</strong>
+Assumindo estoque médio dado por <span class="math inline">\(\overline{E} \approx \frac{Q^*}{2} + ES\)</span>, calcule o <strong>Giro de Estoque anual</strong> (em vezes/ano) e a <strong>Cobertura Média</strong> (em dias).</p></li>
+<li><p><strong>Classificação ABC e Política de Controle:</strong>
+Sabendo que o valor total anual de consumo de peças da distribuidora é de R<span>$</span> 1.200.000,00, calcule a participação percentual do <strong>SKU-M40</strong> no valor total anual, classifique-o na <strong>Curva ABC</strong> e justifique qual política de revisão e inventário (contínuo/rotativo vs. periódico) é mais adequada.</p></li>
+</ol>
+</div>

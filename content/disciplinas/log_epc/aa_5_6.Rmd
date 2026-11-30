@@ -1,0 +1,59 @@
+---
+date: "2022-11-165T00:00:00+01:00"
+draft: false
+menu:
+  log_epc:
+    parent: Atividades de aprendizagem
+    weight: 22
+title: 5. Gestão de estoques
+editor_options: 
+  markdown: 
+    wrap: 70
+output: 
+  blogdown::html_page:
+    toc: true
+type: docs
+weight: 26
+---
+
+<script type="text/x-mathjax-config">
+MathJax.Hub.Config({
+  tex2jax: {
+    skipTags: ['script', 'noscript', 'style', 'textarea', 'pre']
+  }
+});
+</script>
+<script async type="text/javascript"
+  src="https://cdn.mathjax.org/mathjax/latest/MathJax.js?config=TeX-AMS-MML_HTMLorMML">
+</script>
+
+## Estudo de Caso: Distribuidora Horizonte Ltda.
+
+A **Distribuidora Horizonte Ltda.** gerencia o componente **SKU-M40** (motor auxiliar industrial) com os seguintes parâmetros operacionais:
+
+- **Demanda anual ($D$):** 7.200 unidades/ano (ano comercial de 360 dias $\rightarrow$ demanda média diária $\bar{d} = 20$ un/dia).
+- **Variabilidade da demanda:** desvio-padrão diário $\sigma_d = 5$ unidades/dia.
+- **Custo unitário de aquisição ($C$):** R<span>$</span> 80,00 por unidade.
+- **Taxa de manutenção de estoque ($i$):** 25% ao ano sobre o valor do item ($H = i \cdot C$).
+- **Custo de processamento por pedido ($C_p$):** R<span>$</span> 180,00 por pedido.
+- **Tempo de reposição (*lead time*):** fixo em $LT = 9$ dias ($\sigma_{LT} = 0$).
+- **Nível de serviço desejado:** 95% ($z = 1{,}65$).
+
+---
+
+## Questões
+
+1. **Lote Econômico de Compras (LEC):**
+   Calcule o tamanho ótimo do lote de compra ($Q^*$) e o número esperado de pedidos por ano ($N = D / Q^*$). Qual é o custo total anual de pedido + manutenção nesse ponto ótimo?
+
+2. **Estoque de Segurança ($ES$):**
+   Calcule o nível de estoque de segurança necessário para atender ao nível de serviço de 95% ($ES = z \cdot \sigma_d \cdot \sqrt{LT}$). Explique o papel gerencial dessa reserva.
+
+3. **Ponto de Pedido ($PP$):**
+   Considerando revisão contínua $(Q, r)$, em qual nível de estoque disponível deve ser disparado um novo pedido de compra?
+
+4. **Indicadores de Desempenho (Giro e Cobertura):**
+   Assumindo estoque médio dado por $\overline{E} \approx \frac{Q^*}{2} + ES$, calcule o **Giro de Estoque anual** (em vezes/ano) e a **Cobertura Média** (em dias).
+
+5. **Classificação ABC e Política de Controle:**
+   Sabendo que o valor total anual de consumo de peças da distribuidora é de R<span>$</span> 1.200.000,00, calcule a participação percentual do **SKU-M40** no valor total anual, classifique-o na **Curva ABC** e justifique qual política de revisão e inventário (contínuo/rotativo vs. periódico) é mais adequada.
